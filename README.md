@@ -61,3 +61,7 @@ for how the pieces fit.
 [`Morii-OS/.github`](https://github.com/Morii-OS/.github) drives CMake/Ninja projects and
 this is a Cargo one, so it is not covered - and nothing here should be read as tested until
 its own workflow exists.
+
+**Status.** Mori CI does not build this repository yet: it is Rust, and the shared component recipe covers the C++ and Skia side of Mori. Mori publishes no download yet - no APT repository, no signing key of its own, no ISO to install from - so the way to use it is to build it from source.
+
+**Contributing.** [How to send a change](https://github.com/Morii-OS/.github/blob/main/CONTRIBUTING.md) - [build guide](https://github.com/Morii-OS/mori-os/blob/main/docs/building.md) - [where to ask](https://github.com/Morii-OS/.github/blob/main/SUPPORT.md)
