@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reion Wong <reionwong@gmail.com>
 // SPDX-License-Identifier: BSD-3-Clause
 
-// An MCP server over stdio that lets an agent see the Cutefish desktop and use
+// An MCP server over stdio that lets an agent see the Mori OS desktop and use
 // its pointer and keyboard, once the user allows it.
 
 mod apps;
@@ -53,7 +53,7 @@ const READ_ONLY_TOOLS: &[&str] = &[
 const MAX_CLIPBOARD_BYTES: usize = 16 * 1024 * 1024;
 const MAX_ACTION_STEPS: usize = 50;
 
-const INSTRUCTIONS: &str = "Controls the Cutefish desktop the user is sitting at. \
+const INSTRUCTIONS: &str = "Controls the Mori OS desktop the user is sitting at. \
 Take a screenshot first: every x and y is a pixel of the latest screenshot. \
 A screenshot of one window shows it at full resolution in fewer pixels. \
 Use zoom to read small text. Prefer open_application, open and \
