@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 // Installed applications, from their desktop entries, filtered as the
-// Cutefish application registry filters them.
+// The Mori application registry filters them.
 
 use std::collections::HashSet;
 use std::fs;
